@@ -1,0 +1,572 @@
+/*GENERALE*/
+
+/* Background stili*/
+.background_chiaro{
+    -fx-background-color: #DDE6ED;
+    -fx-border-color: transparent;
+}
+.background_scuro{
+    -fx-background-color: #27374DFF;
+
+}
+.sfondo_sfumato{
+    -fx-background-color: linear-gradient(from 50% 0% to 50% 100%, rgb(221, 230, 237) 0%, rgb(39, 55, 77) 99%);
+}
+.sfondo_sfumato2{
+    -fx-background-color: linear-gradient(from 50% 0% to 50% 100%, rgb(39, 55, 77) 0%, rgb(221, 230, 237) 99%);
+}
+
+/* ScrollPane stile */
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+.scroll-pane > .corner {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.scroll-pane .scroll-bar{
+    -fx-background-color: #DDE6ED;
+}
+.scroll-bar:vertical{
+    -fx-background-color: #DDE6ED;
+}
+.scroll-pane .scroll-bar .thumb{
+    -fx-background-color: #526D82;
+    -fx-background-radius: 5;
+}
+
+/* ScrollPane stile */
+.scroll-pane_admin {
+    -fx-background-color: #DDE6ED;
+    -fx-border-color: transparent;
+}
+.scroll-pane_admin > .viewport {
+    -fx-background-color: #DDE6ED;
+    -fx-border-color: transparent;
+}
+.scroll-pane_admin > .corner {
+    -fx-background-color: #DDE6ED;
+    -fx-border-color: transparent;
+}
+
+.scroll-pane_admin .scroll-bar{
+    -fx-background-color: #DDE6ED;
+}
+
+.scroll-pane_admin .scroll-bar .thumb{
+    -fx-background-color: #526D82;
+    -fx-background-radius: 5;
+}
+
+/* Label stile generale */
+.label_testo_scuro{
+    -fx-text-fill: #27374D;
+}
+
+.label_testo_chiaro{
+    -fx-text-fill: #DDE6ED;
+}
+.label_testo_medio{
+    -fx-text-fill: #526D82;
+
+}
+
+/*REGISTRAZIONE E LOGIN*/
+
+.right_side_pane{
+    -fx-background-image: url("../Images/background_login_form_temaBlu.png")
+}
+.input_login{
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #27374d transparent;
+    -fx-text-fill: #27374d;
+}
+.my_button_login {
+    -fx-background-color: #27374d;
+    -fx-text-fill: #dde6ed;
+    -fx-border-color: #27374d;
+}
+.my_button_login:hover {
+    -fx-cursor: hand;
+    -fx-opacity:1;
+}
+.my_button_toggle_pasword {
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+}
+.text_login{
+    -fx-text-fill: #27374D;
+    -fx-fill-width: bold;
+    -fx-fill:#27374D;
+}
+
+
+
+
+/*Dashboaord*/
+
+/*Menu latelare*/
+
+
+.my_button_window {
+    -fx-background-color: #dde6ed;
+    -fx-text-fill: #27374DFF;
+}
+.my_button_window:hover {
+    -fx-cursor: hand;
+    -fx-background-color: #27374d;
+    -fx-text-fill: #DDE6EDFF;
+    -fx-fill: #DDE6EDFF;
+}
+
+.logout_button {
+    -fx-background-color: #dde6ed;
+}
+.logout_button:hover {
+    -fx-cursor: hand;
+    -fx-background-color: #27374d;
+}
+
+.my_button_window FontAwesomeIconView{
+    -fx-fill: #526D82;
+}
+
+.contenitoreViewMenu{
+    -fx-background-color: transparent;
+}
+.footer {
+    -fx-background-color: transparent;
+}
+.cambioTema{
+    -fx-background-color: #DDE6EDFF;
+}
+.cambioTema:hover{
+    -fx-cursor: hand;
+    -fx-background-color: #27374DFF;
+}
+
+ /*Head*/
+#contenitore_centrale{
+    -fx-background-color: #DDE6ED;
+}
+
+
+
+/*Espositore offerte*/
+.pane_offerte_dashboard{
+    -fx-background-color: transparent;
+}
+
+#contenitore_bannerini .viewport{
+    -fx-background-color: #DDE6ED;
+
+}
+.bannerino {
+    -fx-background-color:  linear-gradient(from 0% 0% to 100% 100%, #9DB2BF, #27374D);
+    -fx-border-color: #27374D;
+}
+.bannerino .label {
+    -fx-text-fill: #dde6ed;
+}
+
+
+#frase_motivazionale_rotazione {
+    -fx-text-fill: linear-gradient(from 0% 0% to 100% 100%, #9DB2BF, #27374D);;
+}
+
+/*Calendario*/
+
+.button_calendario{
+    -fx-background-color: transparent;
+    -fx-text-fill: #27374d;
+}
+
+.bottoniCambioMese{
+    -fx-background-color: transparent;
+    -fx-text-fill: #27374d;
+    -fx-bold: true;
+}
+.button_calendario:hover{
+    -fx-background-color: #27374d;
+    -fx-text-fill: white;
+}
+
+.giorno_prenotato{
+    -fx-background-color: #27374d;
+    -fx-text-fill: #DDE6ED;
+}
+.giorno_prenotato:hover{
+    -fx-opacity:1;
+    -fx-text-fill: white;
+}
+#circlePrenotato{
+    -fx-fill:#27374d;
+    -fx-opacity:0.9;
+}
+#circleChiusura{
+    -fx-fill: #27374D;
+    -fx-opacity:0.5;
+}
+
+
+/*ChatBox*/
+#bottone_chat_bot{
+    -fx-background-color: #DDE6ED;
+    -fx-text-fill: #27374D;
+}
+
+#text_field_bot{
+    -fx-background-color: #DDE6ED;
+}
+
+#vbox_chatbot {
+    -fx-background-color: white;
+}
+
+.rispostaBot{
+    -fx-background-color: #DDE6EDFF;
+}
+/*Grafici*/
+
+/*Grafico a candele*/
+.grafico{
+    -fx-background-color: #DDE6ED;
+}
+
+.grafico .chart-bar{
+    -fx-bar-fill: #27374D;
+}
+
+.grafico .chart-series-line	{
+    -fx-stroke: #27374D;
+
+}
+.grafico .chart-line-symbol{
+    -fx-background-color: #9DB2BF;
+
+}
+.grafico .chart-plot-background{
+    -fx-background-color: #DDE6ED;
+
+}
+
+
+
+.grafico .chart-horizontal-grid-lines, .chart-vertical-grid-lines{
+    -fx-stroke: transparent;
+}
+
+.grafico .axis-tick-mark{
+    -fx-stroke: #27374D;
+}
+.grafico .axis-minor-tick-mark{
+    -fx-stroke: transparent;
+}
+
+.grafico .axis-label{
+    -fx-text-fill: #27374D;
+}
+#tendina_grafico{
+    -fx-border-color:#27374D;
+    -fx-background-color:#9DB2BF ;
+    -fx-text-fill: #27374D;
+}
+#tendina_grafico .menu-item{
+    -fx-text-fill: #27374D;
+    -fx-background-color:#9DB2BF ;
+    -fx-border-color: #DDE6ED;
+}
+
+#tendina_grafico .list-cell{
+    -fx-text-fill: #27374D;
+    -fx-background-color:#9DB2BF ;
+    -fx-border-color: #DDE6ED;
+}
+
+
+/*SEZIONE SCHEDA*/
+.btnScheda{
+    -fx-background-color: #dde6ed;
+    -fx-text-fill: #27374DFF;
+}
+
+.btnCreaChiediElimina{
+    -fx-background-color: #526D82;
+    -fx-text-fill: #27374DFF;
+}
+.btnScheda:hover {
+    -fx-cursor: hand;
+    -fx-background-color: #27374d;
+    -fx-text-fill: #DDE6EDFF;
+    -fx-fill: #DDE6EDFF;
+}
+.btnCreaChiediElimina:hover {
+    -fx-cursor: hand;
+    -fx-background-color: #27374d;
+    -fx-text-fill: #DDE6EDFF;
+    -fx-fill: #DDE6EDFF;
+}
+
+.rigaEsercizio {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #9DB2BF, #27374D);
+    -fx-border-color: #27374D;
+}
+#SplitPane > .split-pane-divider {
+    -fx-background-color: #526D82;
+}
+
+/*SEZIONE PRENOTAZIONE*/
+.rigaCompleta{
+    -fx-background-color: #DDE6ED;
+    -fx-border-color: #DDE6ED;
+}
+.contenitoreRigaStoricoProssimi{
+    -fx-background-color:  #526D82;
+    -fx-text-fill: #DDE6ED;
+}
+.contenitoreDettagliRiga{
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #9DB2BF, #27374D);
+}
+.labelInfoStorico{
+    -fx-text-fill:  #1B262C;
+}
+
+.btnGiornoChiusura{
+    -fx-background-color: #BBE1FA;
+}
+.btnPrenotato{
+    -fx-background-color: #BBE1FA;
+    -fx-text-fill: #27374DFF;
+}
+.btnPrenotati{
+    -fx-background-color: #BBE1FA;
+    -fx-text-fill: #27374DFF;
+}
+.btnPrenotati:hover{
+    -fx-cursor: hand;
+    -fx-background-color: #27374d;
+    -fx-text-fill: #DDE6EDFF;
+    -fx-fill: #DDE6EDFF;
+}
+.btnEliminaPrenotazione{
+    -fx-background-color: #BBE1FA;
+    -fx-text-fill: #526D82;
+}
+.btnEliminaPrenotazione:hover{
+    -fx-opacity: 1;
+    -fx-cursor: hand;
+    -fx-background-color: #27374d;
+    -fx-text-fill: #DDE6EDFF;
+    -fx-fill: #DDE6EDFF;
+}
+.btnPrecedenteNO{
+    -fx-background-color: #dde6ed;
+    -fx-text-fill: #27374DFF;
+}
+.btnPrecSucc{
+    -fx-background-color: #dde6ed;
+    -fx-text-fill: #27374DFF;
+}
+
+.btnPrecSucc:hover{
+    -fx-opacity: 1;
+}
+
+/*DATI PROFILO CLIENTE*/
+.bottoni_dinamici_profilo{
+    -fx-background-color: #27374d;
+    -fx-text-fill: #DDE6ED;
+}
+
+.bottoni_dinamici_profilo:hover {
+    -fx-cursor: hand;
+    -fx-background-color: #526D82;
+    -fx-text-fill: #DDE6EDFF;
+    -fx-fill: #DDE6EDFF;
+}
+.bottoni_statici_profilo{
+    -fx-background-color: #27374d;
+    -fx-text-fill: #DDE6ED;
+}
+.bottoni_statici_profilo:hover{
+    -fx-cursor: hand;
+    -fx-background-color: #526D82;
+    -fx-text-fill: #DDE6EDFF;
+    -fx-fill: #DDE6EDFF;
+}
+
+/*SEZIONE CONTATTI */
+#contenitorePagina >.split-pane-divider {
+    -fx-background-color: #526D82;
+    -fx-padding: 0;
+}
+.icone-socials {
+    -fx-background-color: #526D82;
+    -fx-text-fill: #dde6ed;
+}
+.icone-socials:hover {
+    -fx-cursor: hand;
+    -fx-background-color: #27374d;
+    -fx-text-fill: #DDE6EDFF;
+}
+
+/*MODIFICA DATI CLIENTI*/
+
+#radioButtonModificaDati .radio{
+    -fx-background-color: #526D82;
+}
+
+#radioButtonModificaDati:selected .radio{
+    -fx-background-color: #27374d;
+}
+#bottoniConfermaModifica {
+    -fx-background-color: #526D82;
+    -fx-text-fill: #27374DFF;
+}
+#bottoniConfermaModifica:hover {
+    -fx-cursor: hand;
+    -fx-background-color: #27374d;
+    -fx-text-fill: #DDE6EDFF;
+    -fx-fill: #DDE6EDFF;
+}
+
+/*INSERIMENTO DATI PAGAMENTO*/
+#tipoAbbonamento {
+    -fx-text-fill:#27374D;
+}
+#prezzoAbbonamento {
+    -fx-text-fill:#27374D;
+}
+#labelInserimentoDati {
+    -fx-text-fill:#27374D;
+}
+
+#bottonePaga {
+    -fx-background-color: #526D82;
+    -fx-text-fill: #27374DFF;
+}
+
+#bottonePaga:hover {
+    -fx-cursor: hand;
+    -fx-background-color: #27374d;
+    -fx-text-fill: #DDE6EDFF;
+    -fx-fill: #DDE6EDFF;
+}
+
+/*SELEZIONE ABBONAMENTO*/
+
+
+#contenitoreAbbonamenti {
+    -fx-background-color: #DDE6ED;
+    -fx-border-color: #DDE6ED;
+}
+#scrollPaneAbbonamenti:focused {
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+.buttonAbbonati{
+    -fx-background-color: #DDE6ED;
+    -fx-text-fill: #27374DFF
+}
+.buttonAbbonati:hover{
+    -fx-cursor: hand;
+    -fx-background-color: #27374d;
+    -fx-text-fill: #DDE6EDFF;
+    -fx-fill: #DDE6EDFF;
+}
+.contenitoreRiga{
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #9DB2BF, #27374D);
+}
+.anchorPaneContenitore{
+    -fx-background-color: transparent;
+    -fx-border-color: transparent,transparent,transparent;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+/*ALLERT*/
+.dialog-pane {
+    -fx-background-color: #DDE6ED;
+}
+.dialog-pane .content.label {
+    -fx-text-fill: #27374d;
+}
+.dialog-pane .header-panel {
+    -fx-background-color:  #DDE6ED;
+    -fx-text-fill: #27374d;
+}
+.dialog-pane .button-bar .button {
+    -fx-background-color: #526D82;
+    -fx-text-fill: #dde6ed;
+}
+.dialog-pane .button-bar .button:hover {
+    -fx-cursor: hand;
+    -fx-background-color: #27374d;
+    -fx-text-fill: #DDE6EDFF;
+}
+
+/*DASHBOARD ADMIN*/
+.bottoneDashboardAdmin{
+    -fx-background-color: linear-gradient(to bottom, #27374d, #DDE6EDFF);
+    -fx-text-fill: #27374d;
+    -fx-border-color: transparent;
+}
+.sfondoD{
+    -fx-background-color: #DDE6EDFF;
+}
+.bottoneDashboardAdmin:hover {
+    -fx-cursor: hand;
+    -fx-background-color: #DDE6EDFF;
+}
+.riga-dashboard{
+    -fx-background-color: #DDE6EDFF;
+}
+.bottoneAddUtente {
+    -fx-background-color: #27374d;
+    -fx-text-fill: #DDE6EDFF;
+}
+.card{
+    -fx-background-color: linear-gradient(from 50% 0% to 50% 100%, rgb(221, 230, 237) 0%, rgb(39, 55, 77) 99%);
+}
+.bottoni_offerte{
+    -fx-background-color: #27374d;
+    -fx-text-fill: #DDE6ED;
+}
+
+.bottoni_offerte:hover {
+    -fx-cursor: hand;
+    -fx-background-color: #526D82;
+    -fx-text-fill: #DDE6EDFF;
+    -fx-fill: #DDE6EDFF;
+}
+.chart-pie .default-color0 {
+    -fx-pie-color: #27374d;
+}
+.chart-pie .default-color1 {
+    -fx-pie-color: #526D82;
+}
+.chart-pie .default-color2 {
+    -fx-pie-color: #BBE1FA;
+}
+.tortaGenere.chart-pie {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-effect: none;
+}
+.tortaGenere.chart-pie .chart-plot-background {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+.tortaGenere.chart-pie .chart-legend {
+    -fx-background-color: transparent;
+}
+.tortaGenere.chart-pie .chart-title {
+    -fx-background-color: transparent;
+}
+

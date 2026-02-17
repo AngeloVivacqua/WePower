@@ -1,0 +1,20 @@
+.stilePredefinito{
+    -fx-font-family: "Arial";
+    -fx-font-weight: bold;
+}
+.bottoni_dinamici_profilo{
+    -fx-font-weight: bold;
+    -fx-font-family: "Arial";
+    -fx-border-radius: 30;
+    -fx-background-radius: 30;
+    -fx-padding: 0 30;
+    -fx-wrap-text: false;
+}
+.bottoni_statici_profilo{
+    -fx-font-weight: bold;
+    -fx-font-family: "Arial";
+    -fx-border-radius: 30;
+    -fx-background-radius: 30;
+    -fx-padding: 7 30;
+    -fx-wrap-text: false;
+}

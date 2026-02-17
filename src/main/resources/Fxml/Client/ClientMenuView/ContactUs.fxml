@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<SplitPane id="contenitorePagina" dividerPositions="0.5" styleClass="background_chiaro" stylesheets="@../../../Styles/contactUsStyle.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+
+    <items>
+        <StackPane>
+            <children>
+                <VBox id="vboxSocial" alignment="CENTER" spacing="20" styleClass="vbox" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20" AnchorPane.topAnchor="20">
+                    <Label id="iNostriSocial" stylesheets="@../../../Styles/contactUsStyle.css" text="I nostri social">
+                  <styleClass>
+                     <String fx:value="label-titolo" />
+                     <String fx:value="label_testo_medio" />
+                  </styleClass></Label>
+                    <Button id="bottoneSocial" styleClass="icone-socials" stylesheets="@../../../Styles/contactUsStyle.css" text="Instagram">
+                      <graphic>
+                         <ImageView fitHeight="50.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
+                                 <image>
+                                     <Image url="@../../../Images/icona_ig.png" />
+                                 </image>
+                         </ImageView>
+                      </graphic>
+                    </Button>
+                    <Button id="bottoneSocial" styleClass="icone-socials" stylesheets="@../../../Styles/contactUsStyle.css" text="Facebook">
+                  <graphic>
+                     <ImageView fitHeight="50.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
+                          <image>
+                              <Image url="@../../../Images/icona_fb.png" />
+                          </image>
+                     </ImageView>
+                  </graphic></Button>
+                </VBox>
+            </children>
+        </StackPane>
+
+        <StackPane>
+            <children>
+                <VBox alignment="CENTER" spacing="20" styleClass="vbox" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20" AnchorPane.topAnchor="20">
+                    <Label stylesheets="@../../../Styles/contactUsStyle.css" text="I nostri contatti">
+                  <styleClass>
+                     <String fx:value="label-titolo" />
+                     <String fx:value="label_testo_medio" />
+                  </styleClass></Label>
+                    <Label stylesheets="@../../../Styles/contactUsStyle.css" text="Email: info@wepower.it">
+                  <styleClass>
+                     <String fx:value="label-contenuto" />
+                     <String fx:value="label_testo_medio" />
+                  </styleClass></Label>
+                    <Label stylesheets="@../../../Styles/contactUsStyle.css" text="Telefono: 0968 943962">
+                  <styleClass>
+                     <String fx:value="label-contenuto" />
+                     <String fx:value="label_testo_medio" />
+                  </styleClass></Label>
+                    <Label stylesheets="@../../../Styles/contactUsStyle.css" text="Sede: Via G. Marconi, Rende, 87036 (CS)">
+                  <styleClass>
+                     <String fx:value="label-contenuto" />
+                     <String fx:value="label_testo_medio" />
+                  </styleClass></Label>
+                    <Label stylesheets="@../../../Styles/contactUsStyle.css" text="Orari segreteria: LUN-VEN 9-18">
+                  <styleClass>
+                     <String fx:value="label-contenuto" />
+                     <String fx:value="label_testo_medio" />
+                  </styleClass></Label>
+                </VBox>
+            </children>
+        </StackPane>
+    </items>
+</SplitPane>
